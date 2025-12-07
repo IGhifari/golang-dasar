@@ -18,4 +18,4 @@ func main(){
 	)
 
 	fmt.Println(`hai nama saya`, firstName, lastName)
-}t
+}
