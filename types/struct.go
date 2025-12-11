@@ -3,20 +3,20 @@ package main
 
 import "fmt"
 
-type Costumer struct{
+type Customer struct{
 	Name, Address string
 	Age			  int
 }
 
 //Struct Method
-func (costumer Costumer) sayHello(name string) {
-	fmt.Println("Hello", name, "my name is", costumer.Name)
+func (customer Customer) sayHello(name string) {
+	fmt.Println("Hello", name, "my name is", customer.Name)
 }
 
 func main()  {
 
 	//Struct
-	var data Costumer
+	var data Customer
 
 	data.Name = "Ghifari"
 	data.Address = "Jakarta"
@@ -33,7 +33,7 @@ func main()  {
 	fmt.Println(dataGhifari)
 
 	//Struct Literals harus sesuai urutan
-	dataBudi := Costumer{
+	dataBudi := Customer{
 		"Budi",
 		"Bandung",
 		20,
